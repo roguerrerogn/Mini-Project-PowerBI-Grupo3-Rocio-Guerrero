@@ -1,0 +1,113 @@
+id,edad,nacionalidad,motivo,genero,gasto_medio,rango_gasto,madrileño,ocupacion,establecimiento_fav,frecuencia,orientacion_politica,medio_transporte,zona
+1,45,Japón,turismo,mujer,120,100-199 €,FALSE,asalariado,El Corte Inglés,primera vez,NA,metro,callao
+2,49,Suiza,turismo,hombre,270,200 € o más,FALSE,asalariado,Foot Locker,primera vez,izquierdas,taxi,callao
+3,38,Países Bajos,turismo,mujer,270,200 € o más,FALSE,asalariado,McDonald's,primera vez,izquierdas,metro,callao
+4,39,Argentina,turismo,mujer,280,200 € o más,FALSE,autónomo,VIPS,primera vez,izquierdas,andando,plaza españa
+5,23,Chile,turismo,mujer,250,200 € o más,FALSE,uni,McDonald's,primera vez,NA,metro,callao
+6,31,Australia,compras,mujer,10,1–9 €,FALSE,asalariado,Massimo Dutti,semanal,NA,andando,callao
+7,33,Perú,turismo,mujer,310,200 € o más,FALSE,asalariado,VIPS,primera vez,NA,taxi,callao
+8,25,España,trabajo/estudiante,hombre,0,0 €,FALSE,asalariado,VIPS,diario,izquierdas,bus,callao
+9,19,EEUU,trabajo/estudiante,mujer,0,0 €,FALSE,colegio,Uniqlo,diario,NA,andando,montera
+10,29,Argentina,turismo,mujer,270,200 € o más,FALSE,asalariado,VIPS,ocasional,NA,metro,montera
+11,51,Países Bajos,turismo,mujer,220,200 € o más,FALSE,uni,KFC,primera vez,izquierdas,andando,callao
+12,22,España,turismo,mujer,130,100–199 €,FALSE,uni,Casa del Libro,ocasional,derechas,andando,callao
+13,51,China,turismo,hombre,130,100–199 €,FALSE,colegio,McDonald's,ocasional,NA,metro,montera
+14,51,México,turismo,hombre,370,200 € o más,FALSE,jubilado,VIPS,primera vez,derechas,metro,callao
+15,40,España,trabajo/estudiante,hombre,10,1–9 €,FALSE,asalariado,VIPS,diario,derechas,andando,callao
+16,28,Australia,turismo,mujer,340,200 € o más,FALSE,asalariado,& Other Stories,ocasional,derechas,taxi,callao
+17,47,España,otros,mujer,0,0 €,FALSE,asalariado,VIPS,semanal,derechas,bus,montera
+18,31,Rumanía,turismo,hombre,330,200 € o más,FALSE,autónomo,Pull&Bear,primera vez,derechas,metro,callao
+19,16,España,compras,mujer,0,0 €,TRUE,colegio,Uniqlo,mensual,derechas,metro,montera
+20,39,España,turismo,hombre,320,200 € o más,FALSE,asalariado,VIPS,primera vez,derechas,taxi,callao
+21,38,EEUU,turismo,hombre,350,200 € o más,FALSE,desempleado,Starbucks,mensual,NA,metro,plaza españa
+22,42,España,compras,mujer,0,0 €,FALSE,uni,Pans & Company,semanal,NA,metro,callao
+23,22,España,compras,hombre,0,0 €,TRUE,uni,Teatro Capitol,semanal,izquierdas,andando,montera
+24,37,España,residente,hombre,0,1–9 €,TRUE,asalariado,Oysho,diario,izquierdas,andando,montera
+25,68,España,residente,mujer,0,0 €,TRUE,jubilado,Lush,semanal,izquierdas,metro,plaza españa
+26,23,Colombia,turismo,mujer,360,200 € o más,FALSE,asalariado,VIPS,primera vez,NA,taxi,callao
+27,39,España,otros,mujer,0,0 €,TRUE,asalariado,VIPS,ocasional,izquierdas,metro,callao
+28,28,Japón,turismo,mujer,400,200 € o más,FALSE,autónomo,VIPS,semanal,izquierdas,andando,callao
+29,30,Países Bajos,compras,hombre,0,0 €,FALSE,asalariado,Springfield,mensual,izquierdas,metro,callao
+30,36,España,compras,hombre,10,1–9 €,TRUE,asalariado,VIPS,semanal,derechas,metro,montera
+31,39,España,trabajo/estudiante,mujer,0,0 €,TRUE,asalariado,& Other Stories,ocasional,izquierdas,metro,montera
+32,29,España,trabajo/estudiante,hombre,100,100–199 €,TRUE,autónomo,VIPS,ocasional,derechas,metro,callao
+33,22,Canadá,compras,mujer,0,0 €,FALSE,uni,Cines Callao,mensual,NA,metro,montera
+34,20,España,turismo,mujer,120,100–199 €,FALSE,uni,Nike,primera vez,NA,metro,callao
+35,19,España,otros,mujer,0,0 €,TRUE,uni,Teatro EDP Gran Vía,ocasional,izquierdas,andando,banco de españa
+36,24,España,turismo,mujer,300,200 € o más,FALSE,uni,ZA,primera vez,NA,metro,callao
+37,29,Suiza,turismo,hombre,150,100–199 €,FALSE,asalariado,ZARA,ocasional,izquierdas,metro,plaza españa
+38,45,Italia,trabajo/estudiante,mujer,20,10–29 €,FALSE,asalariado,ZARA,diario,derechas,metro,montera
+39,16,EEUU,compras,hombre,10,1–9 €,FALSE,colegio,Mango,semanal,izquierdas,andando,callao
+40,23,Italia,compras,hombre,0,1–9 €,FALSE,asalariado,H&M,ocasional,NA,bus,montera
+41,34,Reino Unido,turismo,hombre,160,100–199 €,FALSE,asalariado,ZARA,semanal,NA,metro,callao
+42,23,Francia,compras,hombre,0,0 €,FALSE,asalariado,Teatro Coliseum,mensual,izquierdas,metro,montera
+43,16,España,trabajo/estudiante,hombre,0,1–9 €,TRUE,colegio,ZARA,primera vez,izquierdas,metro,callao
+44,35,España,trabajo/estudiante,hombre,220,200 € o más,TRUE,asalariado,ZARA,ocasional,izquierdas,andando,callao
+45,24,Reino Unido,turismo,mujer,210,200 € o más,FALSE,asalariado,Stradivarius,primera vez,NA,andando,banco de españa
+46,47,Argentina,turismo,mujer,140,100–199 €,FALSE,autónomo,Rodilla,ocasional,izquierdas,metro,callao
+47,37,España,compras,mujer,0,1–9 €,TRUE,asalariado,Fnac Callao,semanal,NA,andando,montera
+48,69,Brasil,turismo,mujer,330,200 € o más,FALSE,jubilado,ZARA,primera vez,derechas,andando,plaza españa
+49,33,Colombia,residente,mujer,0,1–9 €,FALSE,asalariado,ZARA,diario,izquierdas,metro,montera
+50,32,Reino Unido,turismo,hombre,300,200 € o más,FALSE,asalariado,Teatro Lope de Vega,primera vez,izquierdas,metro,callao
+51,41,Italia,turismo,hombre,400,200 € o más,FALSE,asalariado,WOW Concept,primera vez,NA,andando,callao
+52,60,Países Bajos,turismo,mujer,110,100–199 €,FALSE,jubilado,ZARA,primera vez,izquierdas,metro,callao
+53,17,EEUU,compras,hombre,10,1–9 €,FALSE,colegio,Teatro Lope de Vega,mensual,derechas,metro,callao
+54,71,España,compras,mujer,10,1–9 €,FALSE,jubilado,H&M,mensual,derechas,metro,plaza españa
+55,36,España,otros,hombre,80,30–99 €,FALSE,asalariado,ZARA,ocasional,derechas,metro,callao
+56,40,Colombia,turismo,mujer,140,100–199 €,FALSE,asalariado,Lush,ocasional,NA,andando,callao
+57,28,España,trabajo/estudiante,mujer,0,0 €,FALSE,asalariado,ZARA,mensual,izquierdas,bus,callao
+58,48,España,residente,mujer,0,0 €,TRUE,autónomo,Teatro Coliseum,semanal,NA,coche,callao
+59,29,España,compras,mujer,10,10–29 €,TRUE,asalariado,& Other Stories,semanal,derechas,andando,plaza españa
+60,28,España,residente,mujer,0,0 €,TRUE,asalariado,ZARA,semanal,izquierdas,andando,callao
+61,39,Rumanía,turismo,hombre,320,200 € o más,FALSE,asalariado,ZARA,mensual,derechas,bus,callao
+62,32,Alemania,compras,mujer,0,0 €,FALSE,asalariado,Nike,semanal,derechas,andando,callao
+63,20,España,residente,mujer,10,10–29 €,TRUE,uni,New Balance,ocasional,izquierdas,andando,callao
+64,27,Países Bajos,turismo,hombre,110,100–199 €,FALSE,asalariado,H&M,ocasional,izquierdas,andando,callao
+65,25,España,compras,hombre,10,1–9 €,TRUE,desempleado,Pans & Company,ocasional,izquierdas,metro,banco de españa
+66,43,Suiza,turismo,hombre,220,200 € o más,FALSE,asalariado,Lush,ocasional,izquierdas,andando,montera
+67,34,España,residente,hombre,0,0 €,TRUE,asalariado,Springfield,semanal,izquierdas,metro,callao
+68,52,EEUU,turismo,mujer,370,200 € o más,FALSE,asalariado,ZARA,primera vez,NA,andando,callao
+69,24,Italia,compras,hombre,10,1–9 €,FALSE,uni,Lefties,ocasional,izquierdas,andando,callao
+70,37,Brasil,turismo,mujer,170,100–199 €,FALSE,asalariado,Foot Locker,primera vez,izquierdas,andando,callao
+71,30,España,trabajo/estudiante,mujer,10,10–29 €,TRUE,asalariado,Museo Chicote,diario,derechas,andando,montera
+72,30,Japón,turismo,mujer,280,200 € o más,FALSE,asalariado,ZARA,ocasional,derechas,andando,montera
+73,45,Irlanda,turismo,mujer,320,200 € o más,FALSE,asalariado,ZARA,ocasional,derechas,metro,callao
+74,33,España,compras,hombre,0,0 €,TRUE,asalariado,Teatro EDP Gran Vía,semanal,derechas,metro,montera
+75,52,España,turismo,hombre,370,200 € o más,FALSE,asalariado,Burger King,mensual,izquierdas,metro,callao
+76,32,España,trabajo/estudiante,mujer,0,1–9 €,FALSE,asalariado,Fnac Callao,semanal,izquierdas,metro,banco de españa
+77,22,España,compras,hombre,10,10–29 €,TRUE,uni,ZARA,diario,izquierdas,andando,callao
+78,47,España,otros,hombre,0,0 €,FALSE,asalariado,ZARA,semanal,izquierdas,andando,plaza españa
+79,47,Italia,turismo,mujer,260,200 € o más,FALSE,asalariado,Lefties,primera vez,izquierdas,taxi,plaza españa
+80,20,España,residente,hombre,0,0 €,TRUE,asalariado,VIPS,diario,derechas,andando,callao
+81,27,Irlanda,turismo,mujer,230,200 € o más,FALSE,asalariado,ZARA,ocasional,derechas,metro,plaza españa
+82,34,México,turismo,hombre,250,200 € o más,FALSE,asalariado,ZARA,primera vez,derechas,andando,banco de españa
+83,45,Alemania,compras,hombre,0,0 €,FALSE,asalariado,Lefties,semanal,izquierdas,taxi,montera
+84,53,España,residente,hombre,0,0 €,TRUE,asalariado,ZARA,semanal,izquierdas,metro,callao
+85,16,Reino Unido,turismo,hombre,200,100–199 €,FALSE,colegio,Pull&Bear,primera vez,derechas,metro,callao
+86,34,Reino Unido,turismo,hombre,110,100–199 €,FALSE,desempleado,Starbucks,semanal,NA,metro,montera
+87,41,España,residente,mujer,0,0 €,TRUE,desempleado,McDonald's,mensual,derechas,coche,callao
+88,49,Reino Unido,turismo,hombre,400,200 € o más,FALSE,desempleado,Starbucks,ocasional,izquierdas,bus,callao
+89,25,Rumanía,turismo,mujer,170,100–199 €,FALSE,asalariado,Starbucks,primera vez,izquierdas,andando,callao
+90,26,Portugal,turismo,hombre,160,100–199 €,FALSE,asalariado,Starbucks,primera vez,izquierdas,andando,banco de españa
+91,49,Canadá,turismo,mujer,180,100–199 €,FALSE,asalariado,Teatro EDP Gran Vía,mensual,NA,metro,montera
+92,40,España,trabajo/estudiante,mujer,0,0 €,TRUE,asalariado,Nike,diario,NA,metro,callao
+93,47,España,residente,hombre,10,10–29 €,TRUE,asalariado,Fnac Callao,mensual,derechas,bus,montera
+94,37,España,trabajo/estudiante,hombre,0,0 €,FALSE,asalariado,El Corte Inglés,diario,derechas,metro,banco de españa
+95,51,Perú,turismo,hombre,390,200 € o más,FALSE,autónomo,Casa del Libro,primera vez,derechas,metro,callao
+96,48,España,residente,hombre,0,0 €,TRUE,asalariado,Five Guys,ocasional,NA,metro,montera
+97,16,Perú,otros,mujer,10,1–9 €,FALSE,colegio,Casa del Libro,ocasional,izquierdas,metro,montera
+98,39,Chile,turismo,mujer,390,200 € o más,FALSE,asalariado,Starbucks,primera vez,izquierdas,andando,montera
+99,57,Francia,turismo,hombre,260,200 € o más,FALSE,desempleado,Starbucks,ocasional,derechas,metro,montera
+100,41,España,turismo,hombre,370,200 € o más,FALSE,asalariado,Museo Chicote,primera vez,NA,andando,plaza españa
+101,30,Suiza,turismo,mujer,330,200 € o más,FALSE,asalariado,Starbucks,ocasional,derechas,metro,montera
+102,37,España,compras,hombre,0,0 €,TRUE,desempleado,Tiger,semanal,derechas,metro,callao
+103,43,Irlanda,turismo,mujer,250,200 € o más,FALSE,desempleado,Pull&Bear,semanal,NA,metro,banco de españa
+104,33,Chile,trabajo/estudiante,hombre,0,0 €,FALSE,asalariado,Mango,diario,izquierdas,taxi,montera
+105,57,China,turismo,mujer,290,200 € o más,FALSE,asalariado,VIPS,primera vez,derechas,metro,montera
+106,60,España,residente,hombre,10,1–9 €,TRUE,jubilado,Rodilla,diario,NA,metro,montera
+107,17,Italia,turismo,mujer,290,200 € o más,FALSE,colegio,Starbucks,primera vez,izquierdas,andando,plaza españa
+108,34,Suiza,compras,hombre,0,1–9 €,FALSE,autónomo,& Other Stories,semanal,izquierdas,metro,banco de españa
+109,32,España,compras,mujer,0,0 €,TRUE,asalariado,ZARA,semanal,izquierdas,metro,montera
+110,49,España,residente,mujer,0,0 €,TRUE,asalariado,KFC,semanal,derechas,andando,plaza españa
+111,22,Alemania,trabajo/estudiante,hombre,10,1–9 €,FALSE,asalariado,Pull&Bear,semanal,NA,bus,callao
+112,16,Canadá,turismo,hombre,290,200 € o más,FALSE,colegio,Lush,primera vez,NA,andando,plaza españa
